@@ -1,0 +1,6 @@
+codigo,fecha,movimiento,subtipo,monto,categoria,cuenta,deuda,descripcion
+SEED-2026-11-EXP-VIV,2026-11-05,Gasto,fijo,650.00,Vivienda,Cuenta Corriente Principal,,Duplicado intencional del alquiler de noviembre
+ERR-MONTO-001,2026-11-28,Gasto,variable,-50.00,Chucherías,Billetera Digital,,Monto negativo inválido
+ERR-FECHA-002,2026-13-45,Gasto,fijo,40.00,Transporte,Billetera Digital,,Fecha inválida
+ERR-CUENTA-003,2026-11-28,Ingreso,variable,120.00,Freelance,Cuenta Fantasma,,Cuenta inexistente
+EDGE-VALIDO-004,2026-11-30,Gasto,variable,18.50,Chucherías,Billetera Digital,,Registro válido de prueba en archivo mixto
