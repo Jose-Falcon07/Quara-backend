@@ -1,0 +1,22 @@
+[
+  {
+    "codigo": "SEED-2026-11-INC-SAL",
+    "fecha": "2026-11-01",
+    "movimiento": "Ingreso",
+    "subtipo": "fijo",
+    "monto": "1850.00",
+    "categoria": "Salario",
+    "cuenta": "Cuenta Corriente Principal",
+    "descripcion": "Duplicado intencional de salario noviembre"
+  },
+  {
+    "codigo": "ERR-JSON-MONTO",
+    "fecha": "2026-11-28",
+    "movimiento": "Gasto",
+    "subtipo": "variable",
+    "monto": "0.00",
+    "categoria": "Chucherías",
+    "cuenta": "Billetera Digital",
+    "descripcion": "Monto cero inválido"
+  }
+]

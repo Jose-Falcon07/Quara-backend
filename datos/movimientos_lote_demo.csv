@@ -1,0 +1,6 @@
+codigo,fecha,movimiento,subtipo,monto,categoria,cuenta,deuda,descripcion
+MOV-001,2026-11-28,Ingreso,variable,1500.00,Freelance,Cuenta Corriente Principal,,Proyecto especial desarrollo web
+MOV-002,2026-11-28,Gasto,fijo,250.00,Alimentación,Cuenta Corriente Principal,,Compra mensual despensa
+MOV-003,2026-11-28,Pago de deuda,deuda,100.00,,Cuenta Corriente Principal,Tarjeta Quara Visa,Abono extraordinario tarjeta
+MOV-004,2026-11-29,Gasto,variable,75.00,Ocio y Salidas,Billetera Digital,,Cena con amigos
+MOV-005,2026-11-29,Ingreso,inversion,300.00,Inversiones,Cuenta de Ahorros,,Rendimiento trimestral fondo

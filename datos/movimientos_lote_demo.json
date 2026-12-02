@@ -1,0 +1,32 @@
+[
+  {
+    "codigo": "MOV-JSON-001",
+    "fecha": "2026-11-28",
+    "movimiento": "Ingreso",
+    "subtipo": "variable",
+    "monto": "450.00",
+    "categoria": "Freelance",
+    "cuenta": "Cuenta Corriente Principal",
+    "descripcion": "Consultoría arquitectura API"
+  },
+  {
+    "codigo": "MOV-JSON-002",
+    "fecha": "2026-11-28",
+    "movimiento": "Gasto",
+    "subtipo": "variable",
+    "monto": "32.50",
+    "categoria": "Chucherías",
+    "cuenta": "Billetera Digital",
+    "descripcion": "Café y repostería semanal"
+  },
+  {
+    "codigo": "MOV-JSON-003",
+    "fecha": "2026-11-29",
+    "movimiento": "Pago de deuda",
+    "subtipo": "deuda",
+    "monto": "80.00",
+    "cuenta": "Cuenta Corriente Principal",
+    "deuda": "Préstamo Personal Banco Norte",
+    "descripcion": "Abono extra préstamo personal"
+  }
+]

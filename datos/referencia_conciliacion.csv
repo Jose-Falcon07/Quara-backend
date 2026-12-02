@@ -1,0 +1,6 @@
+codigo,fecha,movimiento,monto,descripcion
+SEED-2026-11-INC-SAL,2026-11-01,Ingreso,1850.00,Salario mensual 2026-11
+SEED-2026-11-EXP-VIV,2026-11-05,Gasto,650.00,Alquiler apartamento 2026-11
+SEED-2026-11-EXP-ALM,2026-11-16,Gasto,360.00,Supermercado y alimentación 2026-11 (diferencia intencional +15 USD)
+SEED-2026-11-EXP-VIV,2026-11-05,Gasto,650.00,Duplicado intencional dentro del archivo de referencia
+REF-FALTANTE-999,2026-11-27,Gasto,42.00,Cargo externo no registrado en Quara
